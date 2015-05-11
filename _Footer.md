@@ -1,0 +1,1 @@
+If it fools you, it's good AI.
